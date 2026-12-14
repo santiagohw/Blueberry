@@ -1,2 +1,17 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<rss version="2.0" xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle"><channel><title>Blueberry Production Updates</title><link>https://github.com/santiagohw/Blueberry</link><description>Official production updates. No updates published yet.</description><language>en</language></channel></rss>
+<rss version="2.0" xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle">
+<channel>
+<title>Blueberry Production Updates</title>
+<link>https://github.com/santiagohw/Blueberry</link>
+<description>Official Blueberry Alpha updates.</description>
+<language>en</language>
+<item>
+<title>Blueberry 0.1.2 — Sound &amp; Haptics</title>
+<sparkle:version>43</sparkle:version>
+<sparkle:shortVersionString>0.1.2</sparkle:shortVersionString>
+<sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+<description><![CDATA[<h2>What's new</h2><ul><li>Adjustable interaction sound volume.</li><li>Improved haptic feedback with four selectable patterns.</li><li>Sound and haptic previews in Settings.</li><li>Persistent feedback preferences.</li></ul><p>Made with care by Fruit Apps, a SHGT company.</p>]]></description>
+<enclosure url="https://github.com/santiagohw/Blueberry/releases/download/v0.1.2/Blueberry-0.1.2.zip" sparkle:edSignature="vu6PIi1tf0oX2KFPfe4h7u2du3YoB1DdOFbwphsXhO0PpWppporrTGTQBsYq46sPPA3UDMBpokQIP3/Pk6/IAg==" length="3391190" type="application/octet-stream"/>
+</item>
+</channel>
+</rss>
