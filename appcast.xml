@@ -1,2 +1,17 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<rss version="2.0" xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle"><channel><title>Blueberry Alpha Updates</title><link>https://github.com/santiagohw/Blueberry</link><description>Official Blueberry updates. No updates published yet.</description><language>en</language></channel></rss>
+<rss version="2.0" xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle">
+  <channel>
+    <title>Blueberry QA Updates</title>
+    <link>https://github.com/santiagohw/Blueberry</link>
+    <description>Temporary QA-only update feed. Not for production clients.</description>
+    <language>en</language>
+    <item>
+      <title>Blueberry 0.1.1 — QA build 41</title>
+      <sparkle:version>41</sparkle:version>
+      <sparkle:shortVersionString>0.1.1</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+      <description>Signed update installation and relaunch test. No feature changes.</description>
+      <enclosure url="https://github.com/santiagohw/Blueberry/releases/download/v0.1.1-qa.41/Blueberry-QA-41.zip" sparkle:edSignature="yKY3wtY4QYi6PSzNc9hR2hP5Zq14kZvKALWBnd4X4Pg3vT7iOukwl8NWcycHcIgE4/Vzhe3QgN1u6EboiLzwAg==" length="1717897" type="application/octet-stream"/>
+    </item>
+  </channel>
+</rss>
