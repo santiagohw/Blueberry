@@ -6,6 +6,14 @@
 <description>Official Blueberry Alpha updates.</description>
 <language>en</language>
 <item>
+<title>Blueberry 0.3.0 — Project Toolbox</title>
+<sparkle:version>61</sparkle:version>
+<sparkle:shortVersionString>0.3.0</sparkle:shortVersionString>
+<sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+<description><![CDATA[<h2>Introducing Project Toolbox</h2><ul><li>Native Toolbox with search, favorites and recent tools (Option+B).</li><li>PDF Organizer with merging, splitting, rotating and drag-and-drop reordering.</li><li>Local text recognition from images and scanned PDFs.</li><li>QR Studio and Quick QR with native macOS window and display selection.</li><li>Color Picker and Quick Color with optional Liquid Glass confirmation.</li><li>Batch Rename with preview and renamed copies.</li><li>Customizable Speed Dial shortcuts and refined native macOS interface.</li></ul><p>This is an Alpha release for Apple Silicon Macs running macOS 26 or later. Quick QR may show a system sharing confirmation. Speed Dial shortcuts can be customized or disabled in Settings. Rebuilt PDFs may lose interactive elements and digital signatures. Review redacted exports before sharing; standard metadata removal is not comprehensive sanitization.</p><p>Made with care by Fruit Apps, a SHGT company.</p>]]></description>
+<enclosure url="https://github.com/santiagohw/Blueberry/releases/download/v0.3.0/Blueberry-0.3.0.zip" sparkle:edSignature="ZbH0rgk4ojQZHcC2WJBkQzvmzlDk7feX8tsQ+bGWgLd5LGzfLxUym9YH2JjyLRlZ5y7IKuwRT1+UDUv6R9UfBQ==" length="3755976" type="application/octet-stream"/>
+</item>
+<item>
 <title>Blueberry 0.2.0 — Project PDF &amp; Frost</title>
 <sparkle:version>51</sparkle:version>
 <sparkle:shortVersionString>0.2.0</sparkle:shortVersionString>
