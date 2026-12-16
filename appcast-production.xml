@@ -6,6 +6,14 @@
 <description>Official Blueberry Alpha updates.</description>
 <language>en</language>
 <item>
+<title>Blueberry 0.2.0 — Project PDF &amp; Frost</title>
+<sparkle:version>51</sparkle:version>
+<sparkle:shortVersionString>0.2.0</sparkle:shortVersionString>
+<sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+<description><![CDATA[<h2>Project PDF</h2><ul><li>PDF and image conversion with multipage export.</li><li>PDF compression, multipage annotation and irreversible rasterized redaction.</li><li>Visual cropping, resizing and standard metadata editing.</li><li>Zoom, Fit Page and Fit Width controls.</li></ul><h2>Project Frost</h2><ul><li>Refined native Liquid Glass and adaptive selection gradients.</li><li>Blueberry and System color themes, with an optional monochrome logo.</li></ul><p>This is an Alpha release for Apple Silicon Macs running macOS 26 or later. Rebuilt PDFs may lose interactive elements and digital signatures. Redacted exports are rasterized; always review the exported document before sharing. Standard metadata removal is not comprehensive sanitization.</p><p>Made with care by Fruit Apps, a SHGT company.</p>]]></description>
+<enclosure url="https://github.com/santiagohw/Blueberry/releases/download/v0.2.0/Blueberry-0.2.0.zip" sparkle:edSignature="DSNIPHFQkc1C5xzX2wZpNBXtWvyk/SNYOCLJ1M5qfiiSM/ulV2/PxHC0L4CNzot9MVx1ZvmB1PKOV0YeL/YEBg==" length="3493661" type="application/octet-stream"/>
+</item>
+<item>
 <title>Blueberry 0.1.2 — Sound &amp; Haptics</title>
 <sparkle:version>43</sparkle:version>
 <sparkle:shortVersionString>0.1.2</sparkle:shortVersionString>
