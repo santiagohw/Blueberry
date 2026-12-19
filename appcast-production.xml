@@ -6,6 +6,14 @@
 <description>Official Blueberry Alpha updates.</description>
 <language>en</language>
 <item>
+<title>Blueberry 0.4.0 — Media Downloader</title>
+<sparkle:version>68</sparkle:version>
+<sparkle:shortVersionString>0.4.0</sparkle:shortVersionString>
+<sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+<description><![CDATA[<h2>Introducing Media Downloader</h2><ul><li>Inspect authorized media links and view available titles, thumbnails and duration.</li><li>Download QuickTime-compatible MP4 files with progress, cancellation and retry.</li><li>Compatible tracks are copied when possible; hardware-accelerated conversion and software fallback are available.</li><li>Download Again saves a separate copy without overwriting the original.</li><li>Improved Toolbox foreground activation and shortcut conflict feedback.</li></ul><p>Apple Silicon, macOS 26 or later. Tested on macOS 27.3; clean macOS 26 compatibility remains unverified. Only download media you own or are authorized to save.</p><p><strong>Installation notice:</strong> This build is ad hoc signed and not notarized by Apple. Gatekeeper rejected it during testing; if installation or launch is blocked, keep or restore your previous version. Leave macOS security protections enabled.</p><p>Third-party notices and corresponding codec source are available with the <a href="https://github.com/santiagohw/Blueberry/releases/tag/v0.4.0">GitHub release</a>.</p><p>Made with care by Fruit Apps, a SHGT company.</p>]]></description>
+<enclosure url="https://github.com/santiagohw/Blueberry/releases/download/v0.4.0/Blueberry-0.4.0-68.zip" sparkle:edSignature="PmMW2uRUkJDgLDrT3WPwPLNjRWM+hpBEnkFgL9jmGspmDUPdUGkuMp+YZ5Uw5GYDWHWJDMeeWWpjE6RlbwDRAg==" length="65814348" type="application/octet-stream"/>
+</item>
+<item>
 <title>Blueberry 0.3.0 — Project Toolbox</title>
 <sparkle:version>61</sparkle:version>
 <sparkle:shortVersionString>0.3.0</sparkle:shortVersionString>
